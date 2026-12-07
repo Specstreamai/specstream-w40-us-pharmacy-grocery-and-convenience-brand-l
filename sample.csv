@@ -1,0 +1,51 @@
+brand_label,scale_label,sector_label,cat_label,city_label,state_name,region_label,hours_label,wikidata_id,source_url
+Five Guys,National Chains,QSR and Fast Food,Fast food restaurants,Opelika,Alabama,South,Extended Hours,Q1131810,https://restaurants.fiveguys.com/2145-interstate-dr
+Hardee's,National Chains,QSR and Fast Food,Fast food restaurants,Opelika,Alabama,South,Standard Hours,Q1585088,https://locations.hardees.com/al/opelika/2530-pepperell-pkwy/
+Honey Baked Ham,Regional Chains,QSR and Fast Food,Fast food restaurants,Opelika,Alabama,South,Standard Hours,Q5893363,https://www.honeybaked.com/stores/1525
+Jack's,Regional Chains,QSR and Fast Food,Fast food restaurants,Opelika,Alabama,South,Extended Hours,Q6110826,https://locations.eatatjacks.com/al/opelika/1903-pepperell-pkwy
+KFC,National Chains,QSR and Fast Food,Fast food restaurants,Opelika,Alabama,South,Standard Hours,Q524757,https://locations.kfc.com/al/opelika/101-sixth-street-north
+Krispy Krunchy Chicken,National Chains,QSR and Fast Food,Fast food restaurants,Opelika,Alabama,South,Extended Hours,Q65087447,https://locations.krispykrunchy.com/al/opelika/2104-west-point-parkway
+LongHorn Steakhouse,Regional Chains,Restaurants and Cafes,Restaurants,Opelika,Alabama,South,,Q3259007,https://www.longhornsteakhouse.com/api/restaurants
+Marco's Pizza,Regional Chains,QSR and Fast Food,Fast food restaurants,Opelika,Alabama,South,Extended Hours,Q6757382,https://www.marcos.com/api/v1.0/locations/stores/A5985C38-DC01-931F7186D567
+Moe's Southwest Grill,Regional Chains,QSR and Fast Food,Fast food restaurants,Opelika,Alabama,South,Extended Hours,Q6889938,https://locations.moes.com/al/opelika/2574-enterprise-drive
+Nothing Bundt Cakes,Regional Chains,Restaurants and Cafes,Pastry stores,Opelika,Alabama,South,Standard Hours,Q62082526,https://www.nothingbundtcakes.com/find-a-bakery/al/opelika/bakery-688.html
+Outback Steakhouse,Regional Chains,Restaurants and Cafes,Restaurants,Opelika,Alabama,South,Extended Hours,Q1064893,https://locations.outback.com/alabama/opelika/2115-pepperell-parkway
+Panda Express,National Chains,QSR and Fast Food,Fast food restaurants,Opelika,Alabama,South,,Q1358690,https://www.pandaexpress.com/locations/al/opelika/3307
+Papa John's,National Chains,QSR and Fast Food,Fast food restaurants,Opelika,Alabama,South,Extended Hours,Q2759586,https://locations.papajohns.com/united-states/al/36801/opelika/2107-pepperell-pkwy-a
+Pizza Hut,National Chains,Restaurants and Cafes,Restaurants,Opelika,Alabama,South,,Q191615,https://locations.pizzahut.com/al/opelika/2640-enterprise-drive
+Sonic,National Chains,QSR and Fast Food,Fast food restaurants,Opelika,Alabama,South,Extended Hours,Q7561808,https://www.sonicdrivein.com/locations/us/al/opelika/1450-fox-run-parkway/store-6785/
+Starbucks,National Chains,Restaurants and Cafes,Cafes,Opelika,Alabama,South,Standard Hours,Q37158,https://www.starbucks.com/apiproxy/v1/locations?lat=&lng=-
+Subway,National Chains,QSR and Fast Food,Fast food restaurants,Opelika,Alabama,South,,Q244457,https://github.com/alltheplaces/alltheplaces/blob/master/locations/spiders/subway_us.py
+Taco Bell,National Chains,QSR and Fast Food,Fast food restaurants,Opelika,Alabama,South,Extended Hours,Q752941,https://locations.tacobell.com/al/opelika/2400-pepperell-pkwy.html
+Tropical Smoothie Cafe,National Chains,QSR and Fast Food,Fast food restaurants,Opelika,Alabama,South,Standard Hours,Q7845817,https://locations.tropicalsmoothiecafe.com/al/opelika/2750-pepperell-pkwy
+Waffle House,National Chains,Restaurants and Cafes,Restaurants,Opelika,Alabama,South,Open 24 Hours,Q1701206,https://locations.wafflehouse.com/opelika-al-1866/
+Waffle House,National Chains,Restaurants and Cafes,Restaurants,Opelika,Alabama,South,Open 24 Hours,Q1701206,https://locations.wafflehouse.com/opelika-al-805/
+Wendy's,National Chains,QSR and Fast Food,Fast food restaurants,Opelika,Alabama,South,Extended Hours,Q550258,https://locations.wendys.com/united-states/al/opelika/1002-2nd-ave
+Whataburger,National Chains,QSR and Fast Food,Fast food restaurants,Opelika,Alabama,South,Standard Hours,Q376627,https://locations.whataburger.com/al/opelika/2501-gateway-dr.html
+Zaxby's,National Chains,QSR and Fast Food,Fast food restaurants,Opelika,Alabama,South,,Q8067525,https://www.zaxbys.com/locations/al/opelika/2089-frederick-rd
+Church's Chicken,Regional Chains,QSR and Fast Food,Fast food restaurants,Opelika,Alabama,South,Extended Hours,Q1089932,https://locations.churchs.com/al/opelika/1200-columbus-parkway
+Freddy's,Regional Chains,QSR and Fast Food,Fast food restaurants,Opelika,Alabama,South,Extended Hours,Q5496837,https://www.freddys.com/location/opelika-al
+Hardee's,National Chains,QSR and Fast Food,Fast food restaurants,Opelika,Alabama,South,Standard Hours,Q1585088,https://locations.hardees.com/al/opelika/1902-marvyn-pkwy/
+Krispy Krunchy Chicken,National Chains,QSR and Fast Food,Fast food restaurants,Opelika,Alabama,South,Standard Hours,Q65087447,https://locations.krispykrunchy.com/al/opelika/2225-marvyn-parkway
+Krispy Krunchy Chicken,National Chains,QSR and Fast Food,Fast food restaurants,Opelika,Alabama,South,Standard Hours,Q65087447,https://locations.krispykrunchy.com/al/opelika/6067-hwy-51-south
+Taco Bell,National Chains,QSR and Fast Food,Fast food restaurants,Opelika,Alabama,South,Extended Hours,Q752941,https://locations.tacobell.com/al/opelika/1300-columbus-parkway.html
+Texas Roadhouse,Regional Chains,Restaurants and Cafes,Restaurants,Opelika,Alabama,South,Extended Hours,Q7707945,https://texasroadhouse.olo.com/menu/opelika/
+Applebee's Neighborhood Grill &,National Chains,Restaurants and Cafes,Restaurants,Auburn,Alabama,South,Extended Hours,Q621532,https://restaurants.applebees.com/en-us/al/auburn/1627-34-opelika-road-84037
+Arby's,National Chains,QSR and Fast Food,Fast food restaurants,Auburn,Alabama,South,Extended Hours,Q630866,https://www.arbys.com/locations/us/al/auburn/1711-s-college-st/store-7156/
+Barberitos,Multi Unit Brands,QSR and Fast Food,Fast food restaurants,Auburn,Alabama,South,Extended Hours,Q4859607,https://restaurants.barberitos.com/al/auburn/1619-opelika-road/
+Captain D's,Regional Chains,QSR and Fast Food,Fast food restaurants,Auburn,Alabama,South,Extended Hours,Q5036616,https://locations.captainds.com/us/al/auburn/1800-opelika-rd
+Chick fil A,National Chains,QSR and Fast Food,Fast food restaurants,Auburn,Alabama,South,Standard Hours,Q491516,https://www.chick-fil-a.com/locations/al/auburn-mall
+Chick fil A,National Chains,QSR and Fast Food,Fast food restaurants,Auburn,Alabama,South,Extended Hours,Q491516,https://www.chick-fil-a.com/locations/al/auburn
+Chipotle,National Chains,QSR and Fast Food,Fast food restaurants,Auburn,Alabama,South,Extended Hours,Q465751,https://locations.chipotle.com/al/auburn/1700-opelika-rd
+Clean Eatz,Regional Chains,Restaurants and Cafes,Cafes,Auburn,Alabama,South,Standard Hours,Q124412638,https://locations.cleaneatz.com/al/auburn/meal-prep-145.html
+Cook Out,Regional Chains,QSR and Fast Food,Fast food restaurants,Auburn,Alabama,South,,Q5166992,https://cookout.com/wp-admin/admin-ajax.php?action=store_search&lat=&lng=-&max_results=50&search_radius=50
+Culver's,National Chains,QSR and Fast Food,Fast food restaurants,Auburn,Alabama,South,Extended Hours,Q1143589,https://www.culvers.com/restaurants/auburn-al-university-dr
+Domino's,National Chains,QSR and Fast Food,Fast food restaurants,Auburn,Alabama,South,Extended Hours,Q839466,https://pizza.dominos.com/alabama/auburn/1100-s-college-st
+Domino's,National Chains,QSR and Fast Food,Fast food restaurants,Auburn,Alabama,South,Extended Hours,Q839466,https://pizza.dominos.com/alabama/auburn/175-n-college-st
+Dunkin',National Chains,QSR and Fast Food,Fast food restaurants,Auburn,Alabama,South,Standard Hours,Q847743,https://www.dunkindonuts.com/locations/us/al/auburn/171-n-college-st/store-359341/
+Dutch Bros. Coffee,National Chains,Restaurants and Cafes,Cafes,Auburn,Alabama,South,Extended Hours,Q5317253,https://locations.dutchbros.com/dutch-bros-coffee-al/auburn/1105-s-college-st
+Great American Cookies,Regional Chains,QSR and Fast Food,Fast food restaurants,Auburn,Alabama,South,,Q5598629,https://ordernew.greatamericancookies.com/gac/1627-opelika-rd-auburn-al-36830
+Insomnia Cookies,Regional Chains,Restaurants and Cafes,Pastry stores,Auburn,Alabama,South,Extended Hours,Q16997024,https://api.insomniacookies.com/graphql
+Jack's,Regional Chains,QSR and Fast Food,Fast food restaurants,Auburn,Alabama,South,Extended Hours,Q6110826,https://locations.eatatjacks.com/al/auburn/1645-s-college-street
+Johnny's New York Style Pizza,Multi Unit Brands,Restaurants and Cafes,Restaurants,Auburn,Alabama,South,Standard Hours,,https://johnnybruscos.com/location/auburn/
+Johnny's New York Style Pizza,Multi Unit Brands,Restaurants and Cafes,Restaurants,Auburn,Alabama,South,Standard Hours,,https://johnnybruscos.com/location/auburnmooresmillrd/
